@@ -1,4 +1,4 @@
-# 📘 STAT 235 – Statistical Methods for Engineering
+# 📘 STAT 235 – Introductory Statistics for Engineering
 
 Made by [Misbah Ahmed Nauman](https://www.linkedin.com/in/misbahan) · [misbahan.com](https://www.misbahan.com/)
 
@@ -71,7 +71,7 @@ STAT-235/
 │   ├── lab 3 assignment solutions.pdf
 │   ├── lab 3 data.xlsx
 │   ├── lab 3 instructions.pdf
-│   └── ~$lab 3 data.xlsx
+│   └── lab 3 data.xlsx
 ├── LAB 4/
 │   ├── lab 4 assignment.pdf
 │   ├── lab 4 assignment solutions.pdf
@@ -79,11 +79,10 @@ STAT-235/
 │   ├── lab 4 instructions.pdf
 │   └── ~$lab 4 data.xlsx
 ├── LAB 5/
-│   ├── lab  5 instructions.pdf
+│   ├── lab 5 instructions.pdf
 │   ├── lab 5 assignment.pdf
 │   └── lab 5 data.xlsx
 ├── STAT 235 Final Formula Sheet.pdf
 ├── STAT 235 Final Tables .pdf
-├── .DS_Store
 └── .gitignore
 ```
